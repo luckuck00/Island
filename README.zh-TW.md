@@ -16,7 +16,7 @@ Island 在 Mac 瀏海兩側顯示 CPU 與記憶體用量。滑鼠移到瀏海，
 
 ## 安裝與啟動
 
-**下載編譯版** — 若 GitHub Releases 已提供 `Island-1.3.9-AppleSilicon-Test.zip`，下載解壓縮後，將 `Island.app` 拖進「應用程式」。此版本採用 ad hoc 本機簽章，尚未經 Apple 公證。若 macOS 阻擋開啟，請先確認檔案來源可信，再依照 [Apple 官方說明](https://support.apple.com/zh-tw/102445) 操作。
+**下載編譯版** — [下載 Apple 晶片版 ZIP](https://github.com/luckuck00/Island/releases/download/v1.3.9/Island-1.3.9-AppleSilicon-Test.zip)，解壓縮後，將 `Island.app` 拖進「應用程式」。此版本採用 ad hoc 本機簽章，尚未經 Apple 公證。若 macOS 阻擋開啟，請先確認檔案來源可信，再依照 [Apple 官方說明](https://support.apple.com/zh-tw/102445) 操作。
 
 **自行編譯** — 在配備 Apple 晶片的 Mac 上安裝 Xcode 和 [rustup](https://rustup.rs/)，確認開發工具指向 Xcode，再於專案根目錄執行下列指令。
 
@@ -39,6 +39,14 @@ open build/Island.app
 - **計時器** — 四組時間可自訂，預設為 1、5、10 分鐘和 1 小時，或自行輸入時、分、秒。提示音和提示視窗可分別開關。倒數無法喚醒睡眠中的 Mac，結束 Island 後計時會停止。
 - **行事曆** — 瀏覽月份不需要授權，選取日期可查看當天行程。每週可從週日或週一開始。
 - **桌面寵物** — 可從三隻內建角色中挑選，或匯入 32 MB 以內的 PNG、JPEG、靜態 WebP。瀏海左右可各放一隻，滑鼠移入時會揮手，收藏可用資料夾分類。macOS 14 以上可選用本機去背。
+
+## 本機時間與倒數
+
+打開計時器，右上角會以 24 小時制顯示 Mac 的本機時間，每秒更新一次。中央大字是倒數時間。
+
+![收合時的本機時間，顯示時、分、秒](docs/images/local-clock.png)
+
+若希望收合後也能看到時間，點齒輪 → **計時器 → 收合時顯示本機時間**。此選項預設關閉。倒數開始後，左側可以暫停或繼續，右側顯示剩餘時間，底部細線顯示進度。倒數結束或重設後，時鐘會自動回來。
 
 ## 全域快捷鍵
 

@@ -16,7 +16,7 @@ The app interface is currently in Traditional Chinese. Both guides cover the sam
 
 ## Get started
 
-**Prebuilt app** — If available under GitHub Releases, download `Island-1.3.9-AppleSilicon-Test.zip`, unzip it, and move `Island.app` to Applications. The app is ad hoc signed and has no Apple notarization. If macOS blocks it, verify the source before following [Apple’s instructions](https://support.apple.com/102445).
+**Prebuilt app** — [Download the Apple silicon ZIP](https://github.com/luckuck00/Island/releases/download/v1.3.9/Island-1.3.9-AppleSilicon-Test.zip), unzip it, and move `Island.app` to Applications. The app is ad hoc signed and has no Apple notarization. If macOS blocks it, verify the source before following [Apple’s instructions](https://support.apple.com/102445).
 
 **Build from source** — On an Apple silicon Mac, install Xcode and [rustup](https://rustup.rs/). Select Xcode as the active developer directory, then run these commands from the repository root.
 
@@ -39,6 +39,14 @@ Click the top center of the screen to open the panel. If you opened it by hoveri
 - **Timer** — Customize four presets (1, 5, 10 and 60 minutes by default), or set hours, minutes, and seconds. Sound and pop-up alerts are independent. A timer cannot wake your Mac and ends when Island quits.
 - **Calendar** — Browse months without granting access. Select a date to see events. Choose Sunday or Monday as the first day of the week.
 - **Desktop pets** — Pick from three built-in characters or import PNG, JPEG, or static WebP files up to 32 MB. Place one pet on each side, hover to wave, and organize favorites in folders. Optional background removal runs on-device on macOS 14 or later.
+
+## Local time and countdown
+
+Open Timer to see your Mac’s local time in the upper right. The 24-hour clock updates every second. The large digits in the center show the countdown.
+
+![Local time with hours, minutes and seconds on the collapsed island](docs/images/local-clock.png)
+
+To keep the clock visible when collapsed, open the gear → **計時器 (Timer) → 收合時顯示本機時間 (Show local time when collapsed)**. This option is off by default. During a countdown, the left button pauses or resumes the timer, the right side shows time remaining, and a thin bar tracks progress. The clock returns when the timer ends or is reset.
 
 ## Global shortcuts
 
