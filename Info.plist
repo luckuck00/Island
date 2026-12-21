@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.islandwidget.Island</string>
+<key>CFBundleExecutable</key><string>Island</string>
+<key>CFBundleName</key><string>Island</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>30</string>
+<key>CFBundleShortVersionString</key><string>1.3.9</string>
+<key>LSUIElement</key><true/>
+<key>NSAppleEventsUsageDescription</key><string>偵測 Apple Music、Spotify、YouTube 與 KKBOX 網頁播放器，並控制你選取的播放來源。</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>在 Island 顯示所選日期的行程名稱和時間，不會新增或修改行程。</string>
+<key>NSCalendarsUsageDescription</key><string>讀取所選日期的行程名稱和時間。</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>在你按下切換按鈕時，嘗試連接已配對的 AirPods。</string>
+</dict></plist>

@@ -1,0 +1,17 @@
+/build/
+/target/
+.DS_Store
+/*.png
+/*.zip
+/probe.txt
+/Pets/
+/Transfer/
+*.xcuserstate
+/*.log
+/*.dSYM/
+*.xcuserdatad/
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
